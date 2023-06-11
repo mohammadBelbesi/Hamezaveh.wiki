@@ -35,7 +35,7 @@
 
 # Tests For Our Web Application
 | # | Test Name | Test Description |Pre-Condition | Test Step | Expected Result | Actual Result | Prev Status | Present Status  |
-|---|---|------------------|---------------|-----------|-----------------|---------------|------------|
+|---|---|------------------|---------------|-----------|-----------------|---------------|------------|------------|
 | 1 | Increase The Quantity Of The Products | Each Product Has A Quantity, And We Check To See If The "+" Button Functioned Properly Or Not | User Logging In By Email And Password | Locating The "+" Button And Clicking It | The Number OF The Quantity Increased By One | We have Success to Increase the quantity Of the Products | Failed | Passed |
 
 
