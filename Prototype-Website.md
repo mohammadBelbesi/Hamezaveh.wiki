@@ -1,0 +1,25 @@
+# Prototype Website User Viewer
+![pc_similation_User jpg](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/11423633-f742-49db-b0a0-554c93ca6a99)
+![pc_similation](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/28eff22a-0f8e-45d0-b926-e03784d00694)
+![pc_similation5](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/340dc2a6-56a4-45a7-9dff-054d80b4c07f)
+![pc_similation1](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/d1adb1e9-f3ef-4514-9695-60b3f916c9d4)
+![pc_similation3](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/259855a1-b173-45c5-a70d-dfa787a1a308)
+![pc_similation4](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/7a08a723-284d-4787-bd69-648bdf2a8f1e)
+# Prototype Phone Website User Viewer
+![phone_similation](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/062c0523-1391-440f-ade9-19b8226fc214)
+![phone_similation1](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/81d1bc48-bea7-4b2a-bdf7-03cc45f3e87c)
+![phone_similation4](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/6e8ee760-c54c-4deb-b1d7-a47f890949b3)
+![phone_similation2](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/62c423a9-0a93-4362-9873-cb2574cfa1fc)
+![phone_similation3](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/deded60c-06af-4232-a1f9-9251efcf8b1d)
+![phone_similation](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/90654937-616e-467b-a530-32e975fda324)
+# Prototype Website Admin Viewer
+![pc_similation_Admin](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/c9a86bf2-ee33-4940-9c07-a443387af70e)
+![pc_similation2](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/4ac25605-e5ca-4b7d-a9e3-5770c7f8db43)
+![pc_similatiosn2](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/e93cafcb-6bc8-4659-8000-196bca3ebc1d)
+![pc_asimilation2](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/288118fc-a205-4210-b353-f486bec20b72)
+![pc_similation21](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/25e31977-b2d4-4771-9b36-fb4b50599114)
+![pc_similsation2](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/5ef8d697-803d-4d68-be3c-4cd4fa41ffa8)
+![pc_simsilation2](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/c3f02abd-28b9-4184-b29c-87b944391a95)
+![pc_similatiaon2](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/65342d68-89d9-4607-8842-3a85f1a333cc)
+![pc_similations](https://github.com/YahyaS3d/Hamezaveh/assets/127425269/f8826bed-6f9a-4a5d-b39e-d8d96fc4f4a8)
+
