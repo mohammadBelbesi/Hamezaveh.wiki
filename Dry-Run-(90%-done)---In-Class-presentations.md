@@ -27,3 +27,15 @@
 ### Specific Event Statistic
 ![scrnli_11_06_2023_11-33-01](https://github.com/mohammadBelbesi/productsStore/assets/127425269/d93ec000-9914-4595-b1e2-90c035b49d80)
 
+# Risk Assessments
+| # | Risk Type | Risk | Severity (1-3) | Probability (1-3) | Response / Prevention program |
+|---|-----------|------|----------------|--------------------|------------------------------|
+| 1 | Financial | Payment processing transport| 2 | 3 | Implement a secure payment gateway, perform regular testing, and provide customer support to address any payment issues; in our website we will provide only a link for this feature |
+| 2 | Data Breach | integration between all pages | 3 | 2 | implement right way of merging each part of the application |
+
+# Tests For Our Web Application
+| # | Test Name | Test Description |Pre-Condition | Test Step | Expected Result | Actual Result | Prev Status | Present Status  |
+|---|---|------------------|---------------|-----------|-----------------|---------------|------------|
+| 1 | Increase The Quantity Of The Products | Each Product Has A Quantity, And We Check To See If The "+" Button Functioned Properly Or Not | User Logging In By Email And Password | Locating The "+" Button And Clicking It | The Number OF The Quantity Increased By One | We have Success to Increase the quantity Of the Products | Failed | Passed |
+
+
