@@ -36,6 +36,9 @@
 # Tests For Our Web Application
 | # | Test Name | Test Description |Pre-Condition | Test Step | Expected Result | Actual Result | Prev Status | Present Status  |
 |---|---|------------------|---------------|-----------|-----------------|---------------|------------|------------|
-| 1 | Increase The Quantity Of The Products | Each Product Has A Quantity, And We Check To See If The "+" Button Functioned Properly Or Not | User Logging In By Email And Password | Locating The "+" Button And Clicking It | The Number OF The Quantity Increased By One | We have Success to Increase the quantity Of the Products | Failed | Passed |
+| 1 | Data stability | Every time a page is moved, information is automatically deleted, including the times we refresh a page | The system is functioning properly and is capable of displaying web pages | Record the initial state of the page, including the displayed information.<br> Move the page to a different location within the system.<br> Refresh the page.<br> Verify if the information previously displayed on the page is automatically deleted. | The data must be stored | the data has been deleted | Failed | Passed- using redux store |
+| 2 | Date Search Validation | Error message is displayed when entering a date in the wrong label | The system is functioning properly and the search module is active | Enter a valid date in the search label instead of the date label.<br> Click on the search button.<br> Verify if an error message is displayed, indicating that the date was entered in the wrong label | An error message should be displayed, indicating that the date was entered in the wrong label | An error message is displayed, indicating that the date was entered incorrectly | Failed | Passed - error message shown |
+
+
 
 
