@@ -33,6 +33,14 @@ In the event the staff spend a lot of time and energy dealing with the customer 
 | Exception Flow | **3a.** The actor enters an incorrect username or password <br> -The system informs the actor and doesn’t allow the actor to proceed |
 | Postcondition | The actor enters his account | 
 
+| Name | Add To Cart |
+| --- | --- |
+| Brief Description | the customer adds a product to his shopping cart |
+| Actors | Customer |
+| Preconditions | The actor has an account |
+| Basic Flow | **1.** The actor logs into the system<br>**2.** The system authenticates the user and starts a session<br>**3.** The actor chooses to add a product to his shopping cart<br>**4.** The system acknowledges that the product is added to the cart <br>**5.** The use case ends |
+| Exception Flow | **1a.** The system fails to authenticate the user<br> The system informs the actor and doesn’t allow the actor to proceed |
+| Postcondition | The product is added to the actor’s shopping cart |  
 
 | Name | Add Event |
 | --- | --- |
@@ -42,16 +50,6 @@ In the event the staff spend a lot of time and energy dealing with the customer 
 | Basic Flow | **1.** The actor logs into the system<br>**2.** The system authenticates the user and starts a session<br>**3.** The actor chooses to add an event<br>**4.** The actor is guided by the system to fill in required information to add an event<br>**5.** The system acknowledges that event added<br>**6.** The use case ends |
 | Exception Flow | **1a.** The system fails to authenticate the user <br>-The system informs the actor and doesn’t allow the actor to proceed <br>**3a.** The system fails to add an event<br> -The system informs the actor |
 | Postcondition | The new event is added |  
-
-
-| Name | Add To Cart |
-| --- | --- |
-| Brief Description | the customer adds a product to his shopping cart |
-| Actors | Customer |
-| Preconditions | The actor has an account |
-| Basic Flow | **1.** The actor logs into the system<br>**2.** The system authenticates the user and starts a session<br>**3.** The actor chooses to add a product to his shopping cart<br>**4.** The system acknowledges that the product is added to the cart <br>**5.** The use case ends |
-| Exception Flow | **1a.** The system fails to authenticate the user<br> The system informs the actor and doesn’t allow the actor to proceed |
-| Postcondition | The product is added to the actor’s shopping cart |  
 ## Risk Assessments
 | # | Risk Type | Risk | Severity (1-3) | Probability (1-3) | Response / Prevention program |
 |---|-----------|------|----------------|--------------------|------------------------------|
