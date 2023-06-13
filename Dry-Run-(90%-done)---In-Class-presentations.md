@@ -11,7 +11,10 @@
 # Shopping Page
 ![scrnli_11_06_2023_10-40-57](https://github.com/mohammadBelbesi/productsStore/assets/127425269/b1a90499-36d5-40b9-8268-41ada676de78)
 # Cart Page
-![scrnli_11_06_2023_10-42-09](https://github.com/mohammadBelbesi/productsStore/assets/127425269/c1197452-73e8-4703-ba1a-6cc54b2853fd)
+## Regular User
+![scrnli_13_06_2023_09-14-34](https://github.com/mohammadBelbesi/Hamezaveh/assets/127425269/e4be3a41-8094-4dfe-bb00-3b7832915903)
+## Member User
+![scrnli_13_06_2023_09-07-27](https://github.com/mohammadBelbesi/Hamezaveh/assets/127425269/102ba4b8-809e-4362-94a1-04f1e7ba49f5)
 # Admin Pages
 ## Managing Events
 ![scrnli_11_06_2023_10-54-36](https://github.com/mohammadBelbesi/productsStore/assets/127425269/e76173a7-0a9a-477e-a39c-76802e81468b)
